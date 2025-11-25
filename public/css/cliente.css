@@ -1,0 +1,89 @@
+/* ============================
+   VARIABLES DE COLOR PASTEL
+   ============================ */
+:root {
+    --crema: #fcefe6;
+    --lavanda: #a89cf3;
+    --lavanda-oscuro: #8c7bd8;
+    --marron: #4b3c3a;
+    --gris-fondo: #f6f7fb;
+    --gris-borde: #ececf3;
+}
+
+/* ============================
+   FUENTE GLOBAL
+   ============================ */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #4c4444ff;
+    min-height: 100vh;
+    margin: 0;
+
+    /* FONDO PASTEL RADIAL */
+    background: radial-gradient(circle at 20% 20%, #fff3ea, #fcefe6 35%, #f8f2ff 80%);
+}
+
+/* ============================
+   TEXTO MARRÓN
+   ============================ */
+.text-brown {
+    color: var(--marron) !important;
+}
+
+/* ============================
+   BOTÓN LAVANDA
+   ============================ */
+.btn-lavanda {
+    background-color: var(--lavanda);
+    color: #fff !important;
+    font-weight: 600;
+    border: none;
+    transition: .3s;
+}
+
+.btn-lavanda:hover {
+    background-color: var(--lavanda-oscuro);
+    color: #fff !important;
+    box-shadow: 0 4px 12px rgba(168, 156, 243, 0.4);
+}
+
+/* ============================
+   PILL BUTTONS
+   ============================ */
+.pill {
+    border-radius: 999px !important;
+}
+
+/* ============================
+   FOOTER
+   ============================ */
+footer {
+    background-color: #fff;
+    color: #5a4b43;
+    border-top: 1px solid #eee;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+/* ============================
+   TARJETAS GENERALES
+   ============================ */
+.card {
+    border-radius: 1.25rem !important;
+}
+
+/* ============================
+   IMÁGENES DEL CATÁLOGO
+   ============================ */
+img.rounded {
+    border-radius: 1rem !important;
+}
+
+/* ============================
+   NAVBAR
+   ============================ */
+header {
+    background: linear-gradient(90deg, rgba(255,255,255,0.95), #fff);
+    border-bottom: 1px solid #eee;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+}
