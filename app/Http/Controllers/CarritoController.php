@@ -24,6 +24,10 @@ class CarritoController extends Controller
     ============================================================ */
     public function agregar(Request $request, $id)
     {
+        if (!session()->has('usuario_id')) {
+            return response()->json(['error' => 'No autenticado'], 401);
+        }
+
         $producto = Producto::find($id);
 
         if (!$producto) {
@@ -62,6 +66,10 @@ class CarritoController extends Controller
     ============================================================ */
     public function actualizarCantidad(Request $request, $id)
     {
+        if (!session()->has('usuario_id')) {
+            return response()->json(['error' => 'No autenticado'], 401);
+        }
+
         $carrito = session()->get('carrito', []);
 
         if (!isset($carrito[$id])) {
@@ -85,6 +93,10 @@ class CarritoController extends Controller
     ============================================================ */
     public function eliminar($id)
     {
+        if (!session()->has('usuario_id')) {
+            return response()->json(['error' => 'No autenticado'], 401);
+        }
+
         $carrito = session()->get('carrito', []);
 
         if (isset($carrito[$id])) {
@@ -105,6 +117,10 @@ class CarritoController extends Controller
     ============================================================ */
     public function vaciar()
     {
+        if (!session()->has('usuario_id')) {
+            return response()->json(['error' => 'No autenticado'], 401);
+        }
+
         session()->forget('carrito');
 
         return response()->json([

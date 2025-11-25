@@ -21,7 +21,7 @@
     {{-- BOTONES --}}
     <div class="pcn-buttons">
         <button 
-            class="btn-detalle-new btn-modal-producto"
+            class="btn-detalle-new btn-modal-producto btn-ver-detalle"
             data-id="{{ $id }}"
             data-nombre="{{ $nombre }}"
             data-precio="{{ $precio }}"
@@ -32,7 +32,7 @@
         </button>
 
         <button 
-            class="btn-agregar-new"
+            class="btn-agregar-new btn-agregar-carrito"
             data-id="{{ $id }}"
             data-nombre="{{ $nombre }}"
             data-precio="{{ $precio }}"

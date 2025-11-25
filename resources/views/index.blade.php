@@ -2,7 +2,7 @@
 
 @section('titulo', "Inicio — Pastelería D'Nokali")
 
-@section('content')
+@section('contenido')
 
 {{-- CARRUSEL PRINCIPAL --}}
 <div class="container-fluid px-0">

@@ -160,6 +160,15 @@
             body: JSON.stringify(data)
         });
 
+        if (res.status === 401) {
+            // Si el servidor indica que no está autenticado, redirigimos al login (si existe la config)
+            if (window.appConfig && window.appConfig.loginUrl) {
+                window.location.href = window.appConfig.loginUrl;
+                return;
+            }
+            throw new Error('No autenticado');
+        }
+
         return await res.json();
     }
 

@@ -1,6 +1,13 @@
-@extends('layouts.app')
+@extends('layouts.cliente')
 
 @section('titulo', 'Detalle del Pedido')
+
+@section('franjaSuperior')
+    @include('components.franja', [
+        'titulo' => 'Detalle del Pedido',
+        'subtitulo' => 'Inicio'
+    ])
+@endsection
 
 @section('contenido')
 @php

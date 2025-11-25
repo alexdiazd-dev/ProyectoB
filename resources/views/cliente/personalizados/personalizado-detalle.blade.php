@@ -1,6 +1,13 @@
-@extends('layouts.app')
+@extends('layouts.cliente')
 
 @section('titulo', "Detalle de Personalización")
+
+@section('franjaSuperior')
+    @include('components.franja', [
+        'titulo' => 'Detalle Personalizado',
+        'subtitulo' => 'Inicio'
+    ])
+@endsection
 
 @section('nav_bar')
     <a class="navbar-brand d-flex align-items-center" href="{{ route('index') }}">

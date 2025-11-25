@@ -31,16 +31,11 @@
             @endauth
 
             {{-- Carrito --}}
-            <a href="{{ route('cliente.carrito') }}" class="text-dark position-relative">
+            @php $cant = session('carrito') ? array_sum(array_map(fn($i)=>$i['cantidad'] ?? 1, session('carrito'))) : 0; @endphp
+            <button type="button" id="btnCarrito" class="btn btn-link text-dark position-relative p-0">
                 <i class="bi bi-cart3 fs-4"></i>
-
-                @php $cant = session('carrito') ? count(session('carrito')) : 0; @endphp
-                @if($cant > 0)
-                    <span class="badge bg-danger position-absolute top-0 start-100 translate-middle">
-                        {{ $cant }}
-                    </span>
-                @endif
-            </a>
+                <span id="carritoContador" class="badge bg-danger position-absolute top-0 start-100 translate-middle" style="{{ $cant > 0 ? '' : 'display:none' }}">{{ $cant }}</span>
+            </button>
 
         </div>
     </div>

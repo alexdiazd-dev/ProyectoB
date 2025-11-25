@@ -2,7 +2,14 @@
 
 @section('titulo', 'Catálogo de Productos')
 
-@section('content')
+@section('franjaSuperior')
+    @include('components.franja', [
+        'titulo' => 'Explora nuestros productos',
+        'subtitulo' => 'Inicio'
+    ])
+@endsection
+
+@section('contenido')
 <div class="container my-5">
 
     {{-- TITULO Y TOTAL --}}

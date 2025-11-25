@@ -1,6 +1,13 @@
-@extends('layouts.app')
+@extends('layouts.cliente')
 
 @section('titulo', 'Detalle de Producto')
+
+@section('franjaSuperior')
+    @include('components.franja', [
+        'titulo' => 'Detalle de Producto',
+        'subtitulo' => 'Inicio'
+    ])
+@endsection
 
 @section('contenido')
 <h3 class="mb-4 text-center text-brown">Detalle del producto</h3>

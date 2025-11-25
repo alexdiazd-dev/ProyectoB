@@ -1,4 +1,11 @@
-@extends('layouts.pasarela')
+@extends('layouts.cliente')
+
+@section('franjaSuperior')
+    @include('components.franja', [
+        'titulo' => 'Método de Pago',
+        'subtitulo' => 'Inicio'
+    ])
+@endsection
 
 @section('contenido')
 

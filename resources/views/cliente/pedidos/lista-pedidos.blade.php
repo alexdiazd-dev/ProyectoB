@@ -1,4 +1,4 @@
-@extends('layouts.app')
+@extends('layouts.cliente')
 
 @section('titulo', 'Mis Pedidos')
 
@@ -58,6 +58,13 @@
 
 @section('barra_navegacion')
     <x-nav-cliente active="pedidos" />
+@endsection
+
+@section('franjaSuperior')
+    @include('components.franja', [
+        'titulo' => 'Mis Pedidos',
+        'subtitulo' => 'Inicio'
+    ])
 @endsection
 
 @section('contenido')
